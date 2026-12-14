@@ -1,6 +1,4 @@
-<script>
-  
-    const TRE_STATE = {
+const TRE_STATE = {
 page: 'postagens',
 cargo: null,
 course: null
@@ -2635,4 +2633,3 @@ window.addEventListener('hashchange', applyDirectLinkFromUrl);
 }
 
 initializeApp();
-</script>
